@@ -1,0 +1,4 @@
+[sơn mykolor](https://baoanhpaint.com/son-mykolor) là dòng sản phẩm sơn trang trí cao cấp, mang đến diện mạo mới cho ngôi nhà. Không đơn thuần là bảo vệ tường, Mykolor gắn liền với công nghệ mới, những tiện ích mới nhằm đáp ứng nhu cầu ngày càng cao của cuộc sống hiện đại.
+Hơn thế nữa, sơn Mykolor với 1040 màu cùng hệ thống hơn 500 trung tâm tư vấn phối và pha màu sơn tự động ở khắp các tỉnh thành trên cả nước, luôn sẵn sàng tư vấn khách hàng chọn màu theo ý, xem trước hình ảnh ngôi nhà, công trình trước khi quyết định sơn.
+
+Hãy đến với siêu thị sơn Bảo Anh – đại lý cấp 1 của  sơn Mykolor hàng đầu Việt Nam. Bạn có thể tham khảo [bảng giá sơn mykolor 2019](https://baoanhpaint.com/bang-gia-son-mykolor-2019-moi-nhat-va-hot-nhat.html). Đây chỉ là mức giá bán lẻ và khi đến với chúng tôi các bạn sẽ có mức chiết khấu tốt nhất thị trường.
